@@ -112,6 +112,6 @@ These are simple rules, not model predictions.
 - Learn priority from labelled urgency data
 
 ## 👥 Team
-| Name | Role |
-|---|---|
-| _Add name_ | _Add role_ |
+- [DEVANSHIE JITENDRA PATEL](https://github.com/devanshiepatel)
+- [MANSHA MANGLANI](https://github.com/mansha19)
+- [TEJASWINI SHELAKE](https://github.com/Tejaswini3232)
