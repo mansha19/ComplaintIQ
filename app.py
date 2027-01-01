@@ -181,13 +181,15 @@ with classify_tab:
             submitted = st.form_submit_button("Analyze complaint", type="primary")
 
         st.write("**When is each priority used?**")
-        for level, color, rule in [
-            ("High", "#b3261e", "The Issue contains 'fraud' or 'unauthorized'."),
-            ("Medium", "#9a5b00", "The Issue contains 'incorrect', 'error' or 'billing' (and no High word)."),
-            ("Low", "#1f6f50", "All other issues."),
-        ]:
-            st.markdown(f'<div class="slip" style="--tag:{color}; padding:.8rem 1rem;">'
-                        f'<span class="tag">{level}</span> {rule}</div>', unsafe_allow_html=True)
+        boxes = "".join(
+            f'<div class="slip" style="--tag:{color}; flex:1; padding:.8rem;">'
+            f'<span class="tag">{level}</span><div>{rule}</div></div>'
+            for level, color, rule in [
+                ("High", "#b3261e", "Fraud, unauthorized"),
+                ("Medium", "#9a5b00", "Incorrect, error, billing"),
+                ("Low", "#1f6f50", "All other issues"),
+            ])
+        st.markdown(f'<div style="display:flex; gap:.6rem;">{boxes}</div>', unsafe_allow_html=True)
 
     with result_col:
         if not submitted:
