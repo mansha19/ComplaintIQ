@@ -97,9 +97,9 @@ HELP = ["Account opening, closing, deposits", "Card charges, fees, disputes", "W
         "Education loan repayment", "Car and bike loans, leases"]
 
 EXAMPLES = {
-    "Wrong report entry": ("Incorrect information on your report", "Account information incorrect"),
-    "Debt not owed": ("Attempts to collect debt not owed", "Debt is not yours"),
-    "Card charge": ("Problem with a purchase shown on your statement", "Credit card company isn't resolving a dispute about a purchase on your statement"),
+    "Fraud or scam": ("Fraud or scam", ""),  # High
+    "Debt not owed": ("Attempts to collect debt not owed", "Debt is not yours"),  # Low
+    "Wrong report entry": ("Incorrect information on your report", "Account information incorrect"),  # Medium
 }
 
 
